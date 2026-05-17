@@ -81,3 +81,5 @@ def deletar_matricula(matricula_id: int, db: Session = Depends(get_db)):
     db.delete(db_matricula)
     db.commit()
     return {"detail": "Matrícula deletada com sucesso"}
+
+app = app
